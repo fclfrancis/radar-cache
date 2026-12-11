@@ -1,0 +1,1 @@
+{"data":"2026-12-11","snapshots":[{"ts":"2026-12-11T07:10:28","ibov_spot":165700,"convergencias":[{"strike_win":167600,"score":2.52,"n_pilares":2,"pilares":["SPY","USO"],"direction":"BEAR","consensus":0.14,"has_divergence":true,"opt":"Put","vol_total":30341.0,"fin_total":21899460.000000004}]}]}
